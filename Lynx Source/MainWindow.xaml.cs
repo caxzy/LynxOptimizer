@@ -7,7 +7,7 @@ namespace LynxUi
 {
     public partial class MainWindow : Window
     {
-        public static readonly string AppVersion = "PREVIEW:0.310.0";
+        public static readonly string AppVersion = "PREVIEW:0.315.0";
 
         public MainWindow()
         {
